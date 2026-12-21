@@ -1,0 +1,357 @@
+.mobile-brand {
+  display: none;
+}
+
+/* MOBILE MENU BUTTON - HIDDEN ON DESKTOP */
+.mobile-menu-btn {
+  display: none;
+}
+
+.mobile-sidebar-overlay {
+  display: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+  .app-layout {
+    display: block;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  /* MOBILE SIDEBAR */
+  .sidebar {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 255px;
+    max-width: 85vw;
+    height: 100dvh;
+    z-index: 1200;
+    background: #ffffff;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    overflow-y: auto;
+    visibility: visible;
+  }
+
+  .sidebar.mobile-menu-open {
+    transform: translateX(0);
+  }
+
+  /* OVERLAY */
+  .mobile-sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 22, 40, 0.4);
+    z-index: 1100;
+  }
+
+  /* HAMBURGER BUTTON */
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: 1px solid #eeeeF4;
+    background: #ffffff;
+    color: #45465b;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  /* TOPBAR */
+  .topbar {
+    height: 64px;
+    padding: 0 14px;
+    gap: 10px;
+  }
+
+  .breadcrumb {
+    display: none;
+  }
+
+  .topbar-actions {
+    flex: 1;
+    min-width: 0;
+    justify-content: flex-end;
+    gap: 9px;
+  }
+
+  /* SEARCH */
+  .search-box {
+    width: min(220px, calc(100vw - 115px));
+    min-width: 0;
+    height: 38px;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .search-box input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    font-size: 11px;
+  }
+
+  .search-box kbd {
+    display: none;
+  }
+
+  .search-box > svg {
+    flex-shrink: 0;
+  }
+
+  .notification-btn {
+    flex-shrink: 0;
+  }
+}
+
+/* GLOBAL SEARCH */
+
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  min-width: 0;
+}
+
+.search-clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #777b90;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.global-search-results {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 430px;
+  max-height: 430px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #e9eaf1;
+  border-radius: 13px;
+  box-shadow: 0 12px 40px rgba(25, 25, 60, 0.14);
+  z-index: 1300;
+  padding: 10px;
+}
+
+.global-search-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 11px;
+  color: #9295a7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.global-search-result {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.global-search-result:hover {
+  background: #f5f4ff;
+}
+
+.global-search-result-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #efedff;
+  color: #6253df;
+  border-radius: 9px;
+}
+
+.global-search-result-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.global-search-result-info strong {
+  color: #292b40;
+  font-size: 12px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.global-search-result-info span {
+  color: #9295a7;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.global-search-result-type {
+  color: #777b90;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.global-search-result > svg {
+  color: #a3a5b5;
+  flex-shrink: 0;
+}
+
+.global-search-empty {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #999bad;
+}
+
+.global-search-empty strong {
+  color: #34364b;
+  font-size: 13px;
+}
+
+.global-search-empty span {
+  font-size: 11px;
+}
+
+.global-search-footer {
+  text-align: center;
+  padding: 11px;
+  color: #9295a7;
+  font-size: 11px;
+  border-top: 1px solid #f0f0f4;
+}
+
+@media (max-width: 600px) {
+  .global-search-results {
+    position: fixed;
+    top: 75px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+    max-height: 70vh;
+  }
+}
+.workspace-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 20, 40, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.workspace-modal {
+  background: #fff;
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.workspace-modal h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.workspace-modal > p {
+  color: #777;
+  margin-bottom: 22px;
+}
+
+.workspace-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workspace-modal label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.workspace-modal input,
+.workspace-modal textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.workspace-modal textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.workspace-modal input:focus,
+.workspace-modal textarea:focus {
+  border-color: #6552e8;
+}
+
+.workspace-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.workspace-modal-actions button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #f0f0f5;
+}
+
+.workspace-modal-actions button[type="submit"] {
+  background: #6552e8;
+  color: white;
+}
+
+.workspace-modal-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.workspace-error {
+  color: #dc2626;
+  font-size: 13px;
+}

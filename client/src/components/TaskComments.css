@@ -1,0 +1,284 @@
+
+.task-comments-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.task-comments-panel {
+  width: 480px;
+  max-width: 100%;
+  height: 100%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -8px 0 30px rgba(0, 0, 0, 0.12);
+}
+
+.task-comments-header {
+  padding: 22px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.task-comments-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4f46e5;
+}
+
+.task-comments-heading h2 {
+  margin: 0;
+  font-size: 19px;
+  color: #111827;
+}
+
+.task-comments-header p {
+  margin: 7px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.task-comments-close {
+  border: none;
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 7px;
+  cursor: pointer;
+}
+
+.task-comments-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.task-comments-empty {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.task-comments-empty h3 {
+  color: #374151;
+  margin: 12px 0 5px;
+}
+
+.task-comments-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.task-comment-card {
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.task-comment-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-comment-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eef2ff;
+  color: #4f46e5;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.task-comment-author {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+
+.task-comment-author strong {
+  color: #111827;
+  font-size: 13px;
+}
+
+.task-comment-author span {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.task-comment-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.task-comment-actions button {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-comment-actions button:hover {
+  background: #f3f4f6;
+  color: #4f46e5;
+}
+
+.task-comment-text {
+  margin: 13px 0 0;
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.task-comment-mentions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  color: #4f46e5;
+  font-size: 12px;
+}
+
+.task-comment-form {
+  padding: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.task-comment-form > label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.task-comment-form textarea,
+.task-comment-edit textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  outline: none;
+  resize: vertical;
+  font: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.task-comment-form textarea:focus,
+.task-comment-edit textarea:focus {
+  border-color: #6366f1;
+}
+
+.task-comment-mention-section {
+  margin-top: 15px;
+}
+
+.task-comment-mention-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.task-comment-member-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  max-height: 90px;
+  overflow-y: auto;
+}
+
+.task-comment-member {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  font-size: 12px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.task-comment-member input {
+  accent-color: #4f46e5;
+}
+
+.task-comment-no-members {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.task-comment-send {
+  width: 100%;
+  margin-top: 15px;
+  padding: 11px;
+  border: none;
+  border-radius: 9px;
+  background: #4f46e5;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.task-comment-send:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.task-comment-edit {
+  margin-top: 12px;
+}
+
+.task-comment-edit > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.task-comment-edit button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 11px;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.task-comment-error {
+  margin: 12px 20px 0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
