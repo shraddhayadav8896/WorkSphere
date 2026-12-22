@@ -2,7 +2,7 @@
 const Task = require("../models/Task");
 const Project = require("../models/Project");
 const Workspace = require("../models/Workspace");
-const User = require("../models/User");
+const User = require("../models/user");
 
 // GET WORKSPACE ANALYTICS
 const getWorkspaceAnalytics = async (req, res) => {
