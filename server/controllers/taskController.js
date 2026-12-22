@@ -1,6 +1,6 @@
 
 const Task = require("../models/Task");
-const Project = require("../models/Project");
+const Project = require("../models/project");
 const Workspace = require("../models/Workspace");
 const createNotification = require("../utils/createNotification");
 const createActivity = require("../utils/createActivity");

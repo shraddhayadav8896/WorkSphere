@@ -1,5 +1,5 @@
 
-const Project = require("../models/Project");
+const Project = require("../models/project");
 const Workspace = require("../models/Workspace");
 const createActivity = require("../utils/createActivity");
 

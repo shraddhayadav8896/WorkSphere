@@ -1,6 +1,6 @@
 
 const mongoose = require("mongoose");
-const Project = require("../models/Project");
+const Project = require("../models/project");
 const Workspace = require("../models/Workspace");
 
 const authorizeProjectRoles = (...allowedRoles) => {
